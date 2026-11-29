@@ -1,0 +1,11 @@
+video.mp4
+main.mp4
+card.mp4
+card-16x9.mp4
+main_frames/
+frames/
+out/
+press-manifest.json
+press-llms.txt
+build_video.sh
+render_main.py
